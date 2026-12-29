@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketMind AI | Smart Marketing</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="sidebar">
+ <div class="brand">✦ MarketMind <span>AI</span></div>
+ <p class="nav-label">WORKSPACE</p>
+ <a class="active" href="#dashboard">▦ Dashboard</a>
+ <a href="#campaigns">◉ Campaigns</a>
+ <a href="#generator">✧ AI Content Studio</a>
+ <a href="#insights">◫ Audience Insights</a>
+ <a href="#analytics">⌁ Analytics</a>
+ <div class="side-bottom">AI-powered marketing<br><small>Smart decisions. Better growth.</small></div>
+</aside>
+<main>
+ <header>
+  <div><small>WORKSPACE / OVERVIEW</small><h1>Marketing Dashboard</h1></div>
+  <div class="profile"><span class="status-dot"></span> Admin Workspace</div>
+ </header>
+ <section id="dashboard">
+  <div class="welcome"><div><small>YOUR MARKETING COMMAND CENTER</small>
+   <h2>Make smarter moves.<br><em>Grow with AI.</em></h2>
+   <p>Track campaigns, discover insights and create content in one place.</p>
+   <a class="primary" href="#generator">Explore AI Studio ↗</a></div>
+   <div class="orb">✦<small>AI</small></div>
+  </div>
+  <div class="section-heading"><div><small>PERFORMANCE SNAPSHOT</small><h2>Overview</h2></div><span class="live">● LIVE DEMO DATA</span></div>
+  <div class="stats">
+   <article><small>Total Campaigns</small><strong id="campaignCount">—</strong><span>↗ Campaign activity</span></article>
+   <article><small>Total Reach</small><strong id="reach">—</strong><span>↗ Audience reached</span></article>
+   <article><small>Ad Clicks</small><strong id="clicks">—</strong><span>↗ Engagement</span></article>
+   <article><small>Conversions</small><strong id="conversions">—</strong><span>↗ Goal completions</span></article>
+  </div>
+ </section>
+ <section id="campaigns" class="panel">
+  <div class="section-heading"><div><small>YOUR WORK</small><h2>Campaigns</h2></div></div>
+  <form id="campaignForm" class="inline-form">
+   <input id="campaignName" placeholder="New campaign name" required>
+   <select id="campaignPlatform"><option>Instagram</option><option>Facebook</option><option>Google Ads</option></select>
+   <button class="primary">+ Create Campaign</button>
+  </form>
+  <div class="table-wrap"><table><thead><tr><th>CAMPAIGN</th><th>PLATFORM</th><th>STATUS</th><th>REACH</th><th>CLICKS</th></tr></thead><tbody id="campaignRows"></tbody></table></div>
+ </section>
+ <section id="generator" class="panel">
+  <div class="section-heading"><div><small>CREATE WITH INTELLIGENCE</small><h2>AI Content Studio ✦</h2></div></div>
+  <p class="muted">Generate a marketing caption for your product or campaign.</p>
+  <div class="generator-form">
+   <label>Product or campaign topic<input id="topic" placeholder="e.g. Eco-friendly skincare launch"></label>
+   <label>Platform<select id="platform"><option>Instagram</option><option>Facebook</option><option>LinkedIn</option><option>Google Ads</option></select></label>
+   <button class="primary" id="generateBtn">✦ Generate Content</button>
+  </div>
+  <div id="result" class="result">Your generated marketing content will appear here.</div>
+  <button class="secondary" id="copyBtn">Copy content</button>
+ </section>
+ <section id="insights" class="panel">
+  <div class="section-heading"><div><small>UNDERSTAND YOUR CUSTOMERS</small><h2>Audience Insights</h2></div></div>
+  <div class="insight-grid"><div><b>18–24</b><p>Largest demo audience</p></div><div><b>Mobile</b><p>Primary device category</p></div><div><b>Social</b><p>Top engagement channel</p></div></div>
+ </section>
+ <section id="analytics" class="panel">
+  <div class="section-heading"><div><small>PERFORMANCE</small><h2>Marketing Analytics</h2></div></div>
+  <div class="bars"><div style="--v:42%"><span>Mon</span></div><div style="--v:66%"><span>Tue</span></div><div style="--v:51%"><span>Wed</span></div><div style="--v:82%"><span>Thu</span></div><div style="--v:70%"><span>Fri</span></div><div style="--v:95%"><span>Sat</span></div><div style="--v:76%"><span>Sun</span></div></div>
+  <p class="muted">Illustrative weekly engagement data for the demo dashboard.</p>
+ </section>
+ <footer>MarketMind AI · AI-Powered Smart Marketing · Academic Project Demo</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
